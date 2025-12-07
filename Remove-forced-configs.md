@@ -1,11 +1,12 @@
-go to 2010_2011_main_menu_v8_0_0 -> cfg -> valve.rc -> and remove anything you want from line **21** and until **33**
+### Go to `2010hud` -> `cfg` -> `valve.rc` -> and remove anything you want from line `25` to `38`
 
 
 > [!CAUTION]
-> Do **NOT** remove any other config other than these:
+> Do **NOT** remove anything else in the file!
 
 Config | Default HUD value | Description
 ---- | ----------- | -----------
+cl_vote_non_input_alpha| 255 | Sets Vote panels transparency to 255
 tf_scoreboard_ping_as_text | 1 | Sets ping values as text on Scoreboard
 tf_hud_target_id_alpha | 255 | Sets Teammate Healthbar transparency to 255
 tf_hud_target_id_disable_floating_health | 1 | Disables Floating HealthBar
